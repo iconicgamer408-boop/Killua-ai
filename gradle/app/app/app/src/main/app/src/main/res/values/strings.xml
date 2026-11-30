@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">LIA</string>
+
+    <string name="splash_tagline">Personal Intelligence Assistant</string>
+    <string name="splash_version">STAGE 2 · BUILD 0.2.0</string>
+
+    <string name="boot_ui_label">UI CORE</string>
+    <string name="boot_ui_status">READY</string>
+    <string name="boot_gemini_label">GEMINI LINK</string>
+    <string name="boot_gemini_status">NOT CONFIGURED</string>
+    <string name="boot_voice_label">VOICE ENGINE</string>
+    <string name="boot_voice_status">NOT INSTALLED</string>
+    <string name="boot_wake_label">WAKE WORD</string>
+    <string name="boot_wake_status">NOT INSTALLED</string>
+</resources>
